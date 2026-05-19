@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Delete Currency</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+}
+.container {
+    width: 500px;
+    margin: 50px auto;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: red;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+a {
+    color: #60a5fa;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>❌ Delete Currency</h1>
+
+    <p>Are you sure?</p>
+
+    <b><%= currency.name %> = <%= currency.rate %></b>
+
+    <form method="POST">
+        <button>Delete</button>
+    </form>
+
+    <br>
+    <a href="/">⬅ Cancel</a>
+</div>
+
+</body>
+</html>
